@@ -1,0 +1,98 @@
+/* Simple page spacing */
+.page {
+  width: 100%;
+  padding: 18px;
+}
+
+section {
+  margin-bottom: 28px;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* Small cards: 4 in one row */
+.small-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.small-card {
+  padding: 10px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  background: white;
+}
+
+.small-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
+  background: #f7f7f7;
+  border-radius: 5px;
+}
+
+.small-card p {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.small-card strong {
+  display: block;
+  margin-top: 5px;
+  font-size: 16px;
+}
+
+/* Large cards: 3 in one row */
+.large-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.large-card {
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: center;
+  background: white;
+}
+
+.large-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+.offer {
+  padding: 14px 5px;
+  background: #00df52;
+  color: #111;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.large-card p {
+  padding: 12px;
+  font-size: 20px;
+}
+
+/* Responsive: cards fit smaller screens */
+@media (max-width: 750px) {
+  .small-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .large-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .large-card img {
+    height: 230px;
+  }
+}
